@@ -1,4 +1,4 @@
-# Hi, I'm Alok Kumar Sharma
+# Hi, I'm Alok Kumar
 
 Maths & CS Student | Sleight of Hand Artist (Card Magician)
 Passionate about AI/ML problem solving, backend development, and applied mathematics.
